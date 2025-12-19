@@ -1,0 +1,108 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	sparkSword: {
+		DisplayName: Spark Sword
+		Tooltip: Ocasionally shoots tiny sparkles
+	}
+
+	chillSword: {
+		DisplayName: Chill Sword
+		Tooltip: Ocasionally shoots chilly sparkles
+	}
+
+	spelunkersLantern: {
+		DisplayName: Spelunker's Lantern
+		Tooltip:
+			'''
+			Shows the location of treasure and ore and gives you faint yellow shine.
+			"For all the shinies you could ever wish for
+			Rubies, saphies, and some precious ore!
+			So whenever you are lost mining at night
+			Remind youself of your precious light!"
+			'''
+	}
+
+	thornRing: {
+		DisplayName: Thorn Ring
+		Tooltip:
+			'''
+			Wearer takes damage from pain.
+			60% extra damage.
+			2/3 of health lost.
+			"A torture device?" -Susie
+			'''
+	}
+
+	bloodRing: {
+		DisplayName: Blood Ring
+		Tooltip:
+			'''
+			Wearer deals incredible damage from agonizing pain.
+			100% extra damage.
+			1 health.
+			"A single scratch is all it takes"
+			'''
+	}
+
+	fireShotgun: {
+		DisplayName: Fire Shotgun
+		Tooltip: You shouldn't have this, just use the hyper barrel shotgun bru
+	}
+
+	sintonizedWand: {
+		Tooltip:
+			'''
+			The true power of the diamond wand, unleashed!
+			Fires a powerful projectile that explodes into a damaging cloud
+			'''
+		DisplayName: Sintonized Wand
+	}
+
+	hyperBarrelShotgun: {
+		DisplayName: Hyper Barrel Shotgun
+		Tooltip: The more barrel the better! eh? eh?
+	}
+
+	frigidBook: {
+		DisplayName: Frigid Book
+		Tooltip: Throw massive chunks of ice on your enemies at a great mana cost
+	}
+
+	aHundredEighty: {
+		DisplayName: GGlitch GGun
+		Tooltip: Haters will say you're holding it wrong
+	}
+
+	manaCorruption: {
+		DisplayName: Mana Corruption
+		Tooltip:
+			'''
+			"Mana = Power"
+			Reduces your maximum health by 100, but empowers your max mana by 120
+			while reducing the mana cost of your weapons by 20%
+			'''
+	}
+
+	fruitPanettone: {
+		DisplayName: Fruit Panettone
+		Tooltip:
+			'''
+			"It can't be that bad!"
+			Inflicts every debuff
+			'''
+	}
+
+	RGBlade: {
+		DisplayName: R G Blade
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	sintonizedWandProjectile.DisplayName: Sintonized Wand Projectile
+	sintonizedExplosion.DisplayName: sintonized Explosion
+	frigidIce.DisplayName: frigid Ice
+	panettoneProjectile.DisplayName: panettone Projectile
+	RGBladeSlash.DisplayName: R G Blade Slash
+}

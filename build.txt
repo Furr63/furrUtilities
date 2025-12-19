@@ -1,0 +1,3 @@
+displayName = Furr Utilities
+author = Furr63
+version = 0.1
